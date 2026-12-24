@@ -1,0 +1,14 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright 2026 Prashant Chaudhary and Kapil Khandelwal
+
+This license covers the result files under data/results/, the digest list
+data/source-files.sha256, and the generated tables and figures under
+data/tables/ and data/figures/.
+
+The code is licensed separately under Apache-2.0 (see LICENSE). These are
+separate scopes, not a choice between licenses for the same file. The public benchmark files are not
+included and keep their own terms.
+
+License deed: https://creativecommons.org/licenses/by/4.0/
+Legal terms: https://creativecommons.org/licenses/by/4.0/legalcode.en

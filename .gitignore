@@ -1,0 +1,5 @@
+build/
+sources/
+tools/
+results.zip
+__pycache__/

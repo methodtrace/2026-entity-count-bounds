@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: If you use this software or its results, please cite the paper below.
+type: software
+title: "Sharp Bounds on Entity Counts from B-Cubed Scores: computational artifact"
+version: 1.0.0
+doi: 10.5281/zenodo.25582902
+repository-code: "https://github.com/methodtrace/2026-entity-count-bounds"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+authors:
+  - family-names: Chaudhary
+    given-names: Prashant
+    orcid: "https://orcid.org/0009-0001-1980-109X"
+    affiliation: Independent Researcher
+  - family-names: Khandelwal
+    given-names: Kapil
+    orcid: "https://orcid.org/0000-0002-5748-6019"
+    affiliation: University of Notre Dame
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25582902
+    description: This version (1.0.0) of this artifact
+  - type: doi
+    value: 10.5281/zenodo.25582901
+    description: All versions of this artifact
+preferred-citation:
+  type: article
+  title: Sharp Bounds on Entity Counts from B-Cubed Scores
+  year: 2026
+  status: preprint
+  authors:
+    - family-names: Chaudhary
+      given-names: Prashant
+      orcid: "https://orcid.org/0009-0001-1980-109X"
+      affiliation: Independent Researcher
+    - family-names: Khandelwal
+      given-names: Kapil
+      orcid: "https://orcid.org/0000-0002-5748-6019"
+      affiliation: University of Notre Dame
