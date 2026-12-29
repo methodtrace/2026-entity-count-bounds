@@ -7,6 +7,8 @@ Scores" by Prashant Chaudhary and Kapil Khandelwal.
 
 - This version (1.0.0): https://doi.org/10.5281/zenodo.25582902
 - All versions: https://doi.org/10.5281/zenodo.25582901
+- Preprint: arXiv:2612.41778, https://doi.org/10.48550/arXiv.2612.41778
+- Published version: none yet
 - Repository: https://github.com/methodtrace/2026-entity-count-bounds, tag `v1.0.0`
 
 ## Run it
